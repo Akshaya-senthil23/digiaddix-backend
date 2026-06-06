@@ -1,0 +1,78 @@
+{
+    "feature_columns": [
+        "Average daily screen time  ",
+        "Main phone usage",
+        "I can stay without using my phone for a whole day. ",
+        "I often think about which game I will play next even when I\u00e2\u0080\u0099m not gaming. ",
+        "I feel unhappy after comparing myself with others on social media. ",
+        "I feel uncomfortable ignoring notifications. ",
+        "After putting my phone away, I soon feel the urge to pick it up again. ",
+        "I rely on my phone to distract myself from uncomfortable emotions. ",
+        "Stopping phone usage feels harder once I have already started. ",
+        "I usually follow impulses on my phone rather than sticking to a plan. ",
+        "I prioritize real-life interactions over phone usage. ",
+        "When I feel bored or stressed, I often choose activities other than my phone. ",
+        "I consciously decide the purpose before unlocking my phone.  ",
+        "The way I use my phone today feels similar to how I used it earlier. ",
+        "I do not prefer offline games than online games ",
+        "My smartphone often becomes a gateway for discovering new ideas or experiences. ",
+        "I feel pressure to keep my social media profile active. ",
+        "I prefer gaming on my phone over other activities",
+        "I open apps without realizing how much time has passed. ",
+        "I unlock my phone even when I don\u00e2\u0080\u0099t have any specific reason to use it. ",
+        "I often say \u00e2\u0080\u009cjust five more minutes\u00e2\u0080\u009d and end up wasting a lot of time. ",
+        "I use my phone after deciding that I should sleep. ",
+        "I feel distracted by notifications during important tasks. ",
+        "I often switch between apps without finishing tasks. ",
+        "When I have free time, my first instinct is to reach for my phone. ",
+        "I continue scrolling or watching even when content is repetitive. ",
+        "I have tried to reduce my phone usage but failed. ",
+        "If my phone battery is low, I feel the need to use it more carefully. ",
+        "I plan my tasks and try to follow a routine. ",
+        "I usually complete my responsibilities before relaxing. ",
+        "I prefer chatting or calling rather than being alone without my phone. "
+    ],
+    "categorical_columns": [
+        "Average daily screen time  ",
+        "Main phone usage"
+    ],
+    "protective_columns_detected": [
+        "I can stay without using my phone for a whole day. ",
+        "I prioritize real-life interactions over phone usage. ",
+        "When I feel bored or stressed, I often choose activities other than my phone. ",
+        "I consciously decide the purpose before unlocking my phone.  ",
+        "If my phone battery is low, I feel the need to use it more carefully. ",
+        "I plan my tasks and try to follow a routine. ",
+        "I usually complete my responsibilities before relaxing. "
+    ],
+    "control_impact_columns": [
+        "I have tried to reduce my phone usage but failed. ",
+        "I use my phone after deciding that I should sleep. ",
+        "I unlock my phone even when I don\u00e2\u0080\u0099t have any specific reason to use it. ",
+        "Stopping phone usage feels harder once I have already started. ",
+        "I feel distracted by notifications during important tasks. ",
+        "I often say \u00e2\u0080\u009cjust five more minutes\u00e2\u0080\u009d and end up wasting a lot of time. ",
+        "I often switch between apps without finishing tasks. ",
+        "I open apps without realizing how much time has passed. "
+    ],
+    "risk_labeling": {
+        "method": "mean_plus_minus_k_std",
+        "k": 0.5,
+        "mean": 2.992066850010578,
+        "std": 0.3335227551317666,
+        "lower": 2.8253054724446947,
+        "upper": 3.158828227576461
+    },
+    "user_type_rules": {
+        "High_and_ControlImpact_ge": 50,
+        "Medium_and_ControlImpact_ge": 55,
+        "Low_and_ControlImpact_ge": 65
+    },
+    "reliability_rules": {
+        "reliable_threshold": 75,
+        "straight_line_start": 0.45,
+        "neutral_spam_start": 0.4,
+        "low_std_threshold": 0.7,
+        "contradiction_penalty": 25
+    }
+}
